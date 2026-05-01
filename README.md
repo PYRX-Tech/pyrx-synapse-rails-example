@@ -4,7 +4,7 @@ All 14 SDK endpoints with [pyrx-synapse](https://rubygems.org/gems/pyrx-synapse)
 
 ## Setup
 
-1. `bundle install`
+1. `gem install pyrx-synapse` (or `bundle install`)
 2. Copy `.env.example` to `.env` and fill in your keys
 3. `bundle exec rails server -p 4010`
 
